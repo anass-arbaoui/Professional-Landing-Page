@@ -1,9 +1,9 @@
-import FAQsThree from "@/components/faqs-3";
+import FAQsThree from "@/components/faqs-4";
 import Features from "@/components/features-3";
 import FooterSection from "@/components/footer";
 import HeroSection from "@/components/hero-section";
-import IntegrationsSection from "@/components/integrations-3";
-import StatsSection from "@/components/stats-2";
+import IntegrationsSection from "@/components/integrations-1";
+import StatsSection from "@/components/stats";
 import TeamSection from "@/components/team";
 
 export default function Home() {
